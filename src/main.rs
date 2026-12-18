@@ -1,6 +1,5 @@
-extern crate aoc_2026;
-extern crate aoc_runner;
-extern crate aoc_runner_derive;
+use aoc_2026;
+use aoc_runner;
 
 use aoc_runner_derive::aoc_main;
 

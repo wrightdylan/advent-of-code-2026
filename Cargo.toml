@@ -1,0 +1,29 @@
+[package]
+name = "aoc_2026"
+version = "0.1.0"
+authors = ["Dylan Wright"]
+edition = "2024"
+rust-version = "1.98.0"
+
+[dependencies]
+aoc-runner = "0.3.0"
+aoc-runner-derive = "0.3.0"
+binarray = { git = "https://github.com/wrightdylan/binarray.git", tag = "0.2.1"}
+bitvecs = { git = "https://github.com/wrightdylan/bitvecs.git", tag = "0.1.1" }
+itertools = "0.16.0"
+num-integer = "0.1.47"
+num-traits = "0.2.19"
+rayon = "1.12.0"
+
+[profile.dev]
+opt-level = 1
+
+[profile.test]
+opt-level = 1
+
+[profile.release]
+strip = "all"
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
